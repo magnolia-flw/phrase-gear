@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>TOEIC フレーズギア</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" crossorigin href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Nunito:wght@600;800&display=swap">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><meta name="theme-color" content="#1747d1"><meta name="robots" content="noindex">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#101b3d;--sub:#505b7c;--blue:#1747d1;--on:#fff;--link:#1747d1;--sun:#ffd23f;--line:#d5dcf0;--soft:#edf2ff;--ok:#0a7a5a;--ng:#c9264a;--b2:#9db8ff;--okb:#dff6ed;--ngb:#fde6eb}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1533;--ink:#eef2ff;--sub:#aab6dc;--blue:#16307f;--on:#fff;--link:#9db8ff;--sun:#ffd23f;--line:#2a3a70;--soft:#14214a;--ok:#5fe0b5;--ng:#ff8ba3;--b2:#4a66c4;--okb:#0e3b38;--ngb:#471a33}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 "M PLUS Rounded 1c","Yu Gothic UI","Hiragino Maru Gothic ProN",sans-serif;overflow-x:clip}
+.en{font-family:Nunito,"M PLUS Rounded 1c",sans-serif;font-weight:800;overflow-wrap:anywhere}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,5vw,42px);line-height:1.15;font-weight:800}h2{font-size:24px;line-height:1.3;font-weight:800}h3{font-size:17px;font-weight:800}
+.w{max-width:1160px;margin:auto;padding-inline:max(16px,4vw)}
+section.w{padding-block:28px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border:0;border-radius:12px;padding:8px 18px;background:var(--soft);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.go{background:var(--sun);color:#101b3d;font-size:18px;font-weight:800;min-height:56px;padding-inline:28px}
+.pri{background:var(--blue);color:#fff}
+input,select,textarea{min-height:44px;border:2px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 12px;font-size:16px;width:100%}
+input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--blue);flex:none}
+label{font-weight:700;font-size:15px}
+.mut{color:var(--sub);font-size:14px}
+header{background:var(--blue);color:#fff;position:sticky;top:0;z-index:5}
+header .w{display:flex;align-items:center;gap:20px;min-height:60px}
+header b{font-weight:800;font-size:18px;white-space:nowrap}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:10px;white-space:nowrap}
+nav a[aria-current]{background:#fff;color:#1747d1}
+.hero{background:var(--blue);color:#fff}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:center;padding-block:20px 40px}
+.hero .mut{color:#dbe5ff}
+.nums{display:flex;gap:28px;margin:22px 0}.nums div{font-size:14px}.nums strong{display:block;font:800 40px/1.1 Nunito,sans-serif}
+#gear{width:100%;max-width:520px;display:block;margin:auto}
+#gear .t{cursor:pointer}#gear .t:hover{opacity:.8}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.sp{justify-content:space-between}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px;margin:14px 0 30px}
+.units button{padding:10px;text-align:left;line-height:1.3;font:800 19px Nunito,sans-serif}
+.bar{display:flex;height:8px;border-radius:9px;overflow:hidden;background:var(--line);margin-top:6px}.bar i{display:block;background:var(--link)}.bar i+i{background:var(--b2)}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.li .en{font-size:18px;line-height:1.35}
+.li .act{display:flex;gap:4px}.li .act button{padding:8px 10px;font-size:14px;background:none;color:var(--link)}
+.li .act [aria-pressed=true]{background:var(--sun);color:#101b3d}
+.st{font-size:13px;font-weight:700;color:var(--sub)}
+.st.s2{color:var(--ok)}
+.trap{color:var(--ng);font-weight:700;font-size:14px}
+mark{background:none;color:inherit;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:4px;text-underline-offset:4px;text-decoration-skip-ink:none}
+#quiz{min-height:100%;display:flex;flex-direction:column}
+.qtop{background:var(--blue);color:#fff}.qtop .w{display:flex;gap:14px;align-items:center;min-height:60px}
+.qtop button{background:#ffffff26;color:#fff}.pg{flex:1;height:10px;border-radius:9px;background:#ffffff40;overflow:hidden}.pg i{display:block;height:100%;background:var(--sun)}
+.q{max-width:760px;width:100%;margin:auto;padding:24px 16px 40px}
+.ask{background:var(--soft);border-radius:20px;padding:36px 22px;text-align:center;margin:12px 0 18px;min-height:150px;display:grid;place-content:center;gap:10px;justify-items:center}
+.ask button:not(.go),.band .sp button{background:var(--bg)}
+.ask .big{font-size:clamp(23px,4.6vw,34px);line-height:1.35;font-weight:800}
+.op{display:grid;gap:10px}
+.op button{display:flex;gap:14px;text-align:left;align-items:center;min-height:56px;border:2px solid var(--line);background:var(--bg);font-size:17px;line-height:1.4;opacity:1}
+.op button span{font:800 15px Nunito,sans-serif;color:var(--sub)}
+.op .r{border-color:var(--ok);background:var(--okb)}.op .x{border-color:var(--ng);background:var(--ngb)}
+.fb{margin-top:18px;display:grid;gap:8px}.fb .j{font-size:22px;font-weight:800}.fb .j.o{color:var(--ok)}.fb .j.n{color:var(--ng)}
+#ans{font:800 22px Nunito,sans-serif;text-align:center;min-height:56px}
+.days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;height:190px;margin-top:14px}
+.days div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:13px;height:100%}
+.days i{display:block;width:100%;background:var(--link);border-radius:6px 6px 0 0;min-height:2px}
+.days div:last-child i{background:var(--sun)}
+.bd{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:16px;margin-top:14px;text-align:center;font-size:14px;font-weight:700}
+.bd svg{width:76px;display:block;margin:0 auto 4px}.bd .off{color:var(--sub)}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:16px 0}
+.band{background:var(--soft)}
+dialog{border:0;border-radius:18px;background:var(--bg);color:var(--ink);padding:22px;width:min(520px,92vw)}dialog::backdrop{background:#0b1533aa}
+#toast{position:fixed;left:50%;translate:-50% 0;bottom:84px;background:#101b3d;color:#fff;padding:10px 18px;border-radius:12px;font-weight:700;z-index:9;max-width:90vw}#toast:empty{display:none}
+@media(max-width:760px){.hero .w,.two{grid-template-columns:minmax(0,1fr)}#gear{max-width:360px}
+nav{position:fixed;inset:auto 0 0;background:var(--blue);padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));gap:2px;z-index:6}nav a{flex:1;text-align:center;padding:10px 2px;font-size:13px}main{padding-bottom:70px}
+.li{grid-template-columns:minmax(0,1fr)}.li .act{margin-left:-10px;flex-wrap:wrap}.days div:nth-child(even) small{visibility:hidden}}
+@media(prefers-reduced-motion:no-preference){.pg i{transition:width .3s}#gear .g{animation:sp 1.1s cubic-bezier(.2,.8,.2,1);transform-origin:center;transform-box:view-box}@keyframes sp{from{transform:rotate(-40deg)}}}
+</style></head><body>
+<header id="head"><div class="w"><b>フレーズギア</b><nav id="nav" aria-label="メニュー"></nav></div></header>
+<main id="main"><section class="w"><p>フレーズを読み込んでいます…</p></section></main>
+<div id="toast" role="status"></div><dialog id="dlg"></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const LV=[['600点レベル',1,400],['730点レベル',401,700],['860点レベル',701,900],['990点レベル',901,1000]];
+let TRAP={};
+// 意味が近く、同じ問題の選択肢に並べない組
+const SAME=[[901,902,903,904,905,906,907],[443,444,96],[165,235],[266,719],[413,615],[103,225],[29,79],[474,285],[894,553],[463,149,610],[551,713],[508,618],[410,411],[333,593],[456,737],[231,616],[143,395]];
+const GAP=[0,1,3,7,14,30],MODE={card:'カード',ej:'英語→日本語',je:'日本語→英語',li:'リスニング',sp:'スペル'};
+const NAV=[['home','ホーム'],['course','コース'],['words','単語帳'],['custom','カスタマイズ'],['report','レポート']];
+let P=[],M=new Map,view='home',ses=null,S={r:0,it:{},days:{},own:[],meta:{t:0,exam:'',goal:'',daily:20,size:10,auto:true,rate:1}};
+let F={q:'',lv:'',st:'',n:50},C={lv:'',st:'',mode:'mix',n:20},paste='',store='ok',tm=0;
+const ymd=(o=0)=>{const d=new Date;d.setDate(d.getDate()+o);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const it=id=>S.it[id]||{},star=id=>it(id).s??(id in TRAP),note=id=>it(id).m??(TRAP[id]?.[0]||'');
+const lvl=p=>typeof p.id==='number'?LV.findIndex(l=>p.id<=l[2]):4;
+const stat=id=>{const b=it(id).b||0;return b>=4?2:b?1:0},ST=['未学習','学習中','定着'];
+const shuf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const toast=t=>{$('toast').textContent=t;clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').textContent='',2600)};
+const day=()=>S.days[ymd()]??={n:0,k:0,s:0,w:0};
+
+/* ---- 保存: この端末の中だけ ---- */
+const ck=id=>typeof id==='number'?'p'+((id-1)/100|0):'px';
+const save=()=>{try{localStorage.setItem('gear1',JSON.stringify(S));store='ok'}catch{store='err'}const e=$('store');if(e)e.textContent=storeText()};
+const storeText=()=>store==='err'?'この端末に保存できません。ブラウザのプライベートモードを解除してください。':'学習記録はこの端末の中に保存されています。';
+function merge(k,d){if(!d)return false;const r=d.r||0;if(r<S.r)return false;if(r>S.r){S.r=r;S.it={};S.days={}}let ch=false;
+  if(k==='meta'){if((d.t||0)>S.meta.t){const{r:_,...m}=d;S.meta={...S.meta,...m};ch=true}}
+  else if(k==='days')for(const x in d.d||{}){const a=S.days[x]??={n:0,k:0,s:0,w:0};for(const f in a)if((d.d[x][f]||0)>a[f]){a[f]=+d.d[x][f];ch=true}}
+  else if(k==='own')for(const o of d.l||[]){const a=S.own.find(z=>z.id===o.id);if(!a){S.own.push({...o});ch=true}else if((o.t||0)>(a.t||0)){Object.assign(a,o);ch=true}}
+  else for(const i in d.i||{})if((d.i[i].t||0)>(S.it[i]?.t||0)){S.it[i]={...d.i[i]};ch=true}
+  return ch}
+/* ---- データ ---- */
+let base=[];
+function index(){P=[...base,...S.own.filter(o=>!o.del).map(o=>({id:String(o.id),en:String(o.en),ja:String(o.ja),key:keyOf(String(o.en))}))];M=new Map(P.map(p=>[p.id,p]))}
+const keyOf=en=>(en.match(/[A-Za-z][A-Za-z'-]*/g)||[en]).sort((a,b)=>b.length-a.length)[0];
+const due=()=>P.filter(p=>it(p.id).b&&it(p.id).d<=ymd()).sort((a,b)=>star(b.id)-star(a.id)||(it(a.id).d<it(b.id).d?-1:1));
+const fresh=()=>{const u=P.filter(p=>!it(p.id).b);return[...u.filter(p=>star(p.id)),...u.filter(p=>!star(p.id))]};
+const newLeft=()=>Math.max(0,Math.min(S.meta.daily-day().w,fresh().length));
+const streak=()=>{let n=0,i=S.days[ymd()]?.n?0:-1;while(S.days[ymd(i)]?.n){n++;i--}return n};
+const left=()=>{if(!/^\d{4}-\d\d-\d\d$/.test(S.meta.exam))return null;const[y,m,d]=S.meta.exam.split('-').map(Number),n=new Date;return Math.round((new Date(y,m-1,d)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5)};
+
+/* ---- 音声 ---- */
+let voice=null;const pickV=()=>{const v=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));voice=v.find(x=>/en.US/i.test(x.lang)&&/natural|google|aria|jenny/i.test(x.name))||v.find(x=>/en.US/i.test(x.lang))||v[0]||null};
+if('speechSynthesis'in window){pickV();speechSynthesis.addEventListener?.('voiceschanged',pickV)}
+const say=t=>{if(!('speechSynthesis'in window)||!voice)return toast('この端末では英語音声が使えません。端末の設定で英語の読み上げ音声を追加してください');speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/〜/g,''));u.lang='en-US';u.voice=voice;u.rate=S.meta.rate;speechSynthesis.speak(u)};
+
+/* ---- 出題 ---- */
+const pickMode=id=>{const b=it(id).b||0;return b<2?'ej':b===2?'je':b===3?(voice?'li':'je'):'sp'};
+function start(title,q){if(!q.length)return toast('該当するフレーズがありません');ses={title,q,i:0,done:false,miss:[],ok:0,tot:0,known:[],opts:null,pick:null,back:view};prep();draw();scrollTo(0,0)}
+function today(){const N=S.meta.size,d=due(),nl=newLeft();let nr=Math.min(d.length,nl?Math.ceil(N*.7):N),nn=Math.min(nl,N-nr);nr=Math.min(d.length,N-nn);
+  if(!nr&&!nn)nn=Math.min(N,fresh().length);
+  const q=shuf(d.slice(0,nr)).map(p=>({id:p.id,m:pickMode(p.id)})),n=fresh().slice(0,nn);
+  for(let i=0;i<n.length;i+=5){const g=n.slice(i,i+5);q.push(...g.map(p=>({id:p.id,m:'card'})),...shuf(g).map(p=>({id:p.id,m:'ej'})))}
+  start('今日の学習',q)}
+const kind=j=>/[。？?]$|[たいだす]$/.test(j)?(/[るうくすつぬむぐぶ]$/.test(j)?1:2):0;
+function options(p,je){const ex=new Set(SAME.filter(g=>g.includes(p.id)).flat()),L=lvl(p),seen=new Set([p.ja,p.en]);
+  const c=P.filter(x=>x!==p&&!ex.has(x.id)&&x.ja!==p.ja).map(x=>[Math.abs(x.ja.length-p.ja.length)*.5+(kind(x.ja)!==kind(p.ja))*5+(lvl(x)!==L)*2+Math.random()*5,x]).sort((a,b)=>a[0]-b[0]);
+  const o=[je?p.en:p.ja];if(!je&&TRAP[p.id])o.push(TRAP[p.id][1]);
+  for(const[,x]of c){if(o.length>3)break;const t=je?x.en:x.ja;if(!seen.has(t)){seen.add(t);o.push(t)}}return shuf(o)}
+function prep(){const c=ses.q[ses.i];ses.done=false;ses.pick=null;ses.typed='';tm=Date.now();if(!c)return;const p=M.get(c.id);if(!p){ses.q.splice(ses.i,1);return prep()}
+  ses.opts=/ej|je|li/.test(c.m)?options(p,c.m==='je'):null;if(c.m==='li'||(S.meta.auto&&/card|ej/.test(c.m)))setTimeout(()=>voice&&say(p.en),200)}
+const put=(id,o)=>{S.it[id]={...it(id),...o,t:Date.now()};save(ck(id))};
+const clock=()=>{day().s+=Math.min(60,Math.round((Date.now()-tm)/1000));tm=Date.now()};
+function grade(ok){const c=ses.q[ses.i],a=it(c.id),T=ymd();ses.undo={it:S.it[c.id]&&{...a},day:{...day()},miss:[...ses.miss],ok:ses.ok,tot:ses.tot,len:ses.q.length};ses.done=true;ses.right=ok;clock();const d=day();d.n++;if(ok)d.k++;if(!a.b)d.w++;
+  let b=a.b||0,D=a.d;const o={n:(a.n||0)+1,k:(a.k||0)+(ok?1:0)};
+  if(ok){if(c.re||a.lw===T){b=b||1;if(!D||D<=T)D=ymd(1)}else if(!b||D<=T){b=ses.known.includes(c.id)&&b<3?3:Math.min(5,b+1);D=ymd(GAP[b])}}
+  else{b=1;D=T;o.lw=T}
+  if(!c.re){ses.tot++;if(ok)ses.ok++}
+  if(!ok){if(!ses.miss.includes(c.id))ses.miss.push(c.id);ses.q.splice(Math.min(ses.i+4,ses.q.length),0,{id:c.id,m:c.m,re:1})}
+  put(c.id,{...o,b,d:D});save('days')}
+const norm=s=>s.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]/g,'');
+function answer(i){if(ses.done||!ses.opts?.[i])return;const c=ses.q[ses.i],p=M.get(c.id);ses.pick=i;grade(ses.opts[i]===(c.m==='je'?p.en:p.ja));if(S.meta.auto&&c.m==='je')say(p.en);draw()}
+function spell(give){const p=M.get(ses.q[ses.i].id);ses.typed=give?'':$('ans').value;if(!give&&!ses.typed.trim())return;grade(!give&&norm(ses.typed)===norm(p.key));if(S.meta.auto&&voice)say(p.en);draw()}
+function next(){const c=ses.q[ses.i];if(c.m==='card'&&!ses.done){clock();save('days')}ses.i++;prep();draw();scrollTo(0,0)}
+function okAnyway(){const u=ses.undo,id=ses.q[ses.i].id;if(u.it)S.it[id]=u.it;else delete S.it[id];S.days[ymd()]=u.day;ses.miss=u.miss;ses.ok=u.ok;ses.tot=u.tot;if(ses.q.length>u.len)ses.q.splice(Math.min(ses.i+4,u.len),1);grade(true);draw()}
+
+/* ---- 画面 ---- */
+const hi=p=>{const i=p.en.indexOf(p.key);return i<0?E(p.en):E(p.en.slice(0,i))+'<mark>'+E(p.key)+'</mark>'+E(p.en.slice(i+p.key.length))};
+const trap=id=>note(id)?`<p class="trap">×${E(note(id))}</p>`:'';
+const unit=u=>base.slice(u*20,u*20+20);
+const mean=u=>unit(u).reduce((s,p)=>s+Math.min(4,it(p.id).b||0),0)/80;
+const bar=l=>{const n=l.length||1,a=l.filter(p=>stat(p.id)===2).length,b=l.filter(p=>stat(p.id)===1).length;return`<div class="bar"><i style="width:${a/n*100}%"></i><i style="width:${b/n*100}%"></i></div>`};
+const opt=(l,v)=>l.map(([a,b])=>`<option value="${E(a)}"${String(a)===String(v)?' selected':''}>${E(b)}</option>`).join('');
+const LVO=[['','すべてのレベル'],...LV.map((l,i)=>[i,l[0]]),[4,'追加したフレーズ']],STO=[['','すべての状態'],['star','苦手'],['miss','最近まちがえた'],['0','未学習'],['1','学習中'],['2','定着']];
+const filt=(lv,st)=>P.filter(p=>(lv===''||lvl(p)===+lv)&&(st===''||(st==='star'?star(p.id):st==='miss'?it(p.id).lw>=ymd(-7):stat(p.id)===+st)));
+
+function gear(){const pt=(r,a)=>{a=(a-90)*Math.PI/180;return(260+r*Math.cos(a)).toFixed(1)+' '+(260+r*Math.sin(a)).toFixed(1)};
+  const mix=m=>m?`color-mix(in srgb,#ffd23f ${Math.round(30+m*70)}%,#e6edff)`:'#5c82ec';
+  const teeth=[...Array(50)].map((_,u)=>{const a=u*7.2+3.6,m=mean(u);return`<path class="t" data-a="unit" data-v="${u}" fill="${mix(m)}" d="M${pt(196,a-3.2)}L${pt(222,a-3.2)}L${pt(250,a-1.9)}A250 250 0 0 1 ${pt(250,a+1.9)}L${pt(222,a+3.2)}L${pt(196,a+3.2)}Z"><title>ユニット${u+1}</title></path>`}).join('');
+  const arcs=LV.map((l,i)=>{const a=(l[1]-1)*.36+1,b=l[2]*.36-1,mid=(a+b)/2,[x,y]=pt(156,mid).split(' ');return`<path d="M${pt(186,a)}A186 186 0 ${b-a>180?1:0} 1 ${pt(186,b)}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><text x="${x}" y="${+y+6}" text-anchor="middle" font-size="18" font-weight="800" fill="#fff" font-family="Nunito,sans-serif">${l[0].slice(0,3)}</text>`}).join('');
+  const n=P.filter(p=>stat(p.id)===2).length;
+  return`<svg id="gear" viewBox="0 0 520 520" role="img" aria-label="定着 ${n} / ${P.length}。歯1つが1ユニット"><g class="g">${teeth}</g>${arcs}<circle cx="260" cy="260" r="132" fill="#fff"/><text x="260" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#505b7c">定着したフレーズ</text><text x="260" y="288" text-anchor="middle" font-size="76" font-weight="800" fill="#1747d1" font-family="Nunito,sans-serif">${n}</text><text x="260" y="322" text-anchor="middle" font-size="20" font-weight="700" fill="#505b7c">/ ${P.length}</text></svg>`}
+
+const V={
+home(){const d=left(),dn=due().length,nl=newLeft(),rest=fresh().length,need=d>0?Math.ceil(rest/Math.max(1,d-Math.min(14,d/4|0))):0;
+  return`<div class="hero"><div class="w"><div><h1>${d===null?'今日の学習':d>0?`試験まであと${d}日`:d===0?'今日が試験日です':'次の試験日を決めましょう'}</h1>
+  <p class="mut" style="margin-top:6px">${S.meta.goal?`目標 ${E(S.meta.goal)}点・`:''}連続学習 ${streak()}日</p>
+  <div class="nums"><div><strong>${dn}</strong>復習</div><div><strong>${nl}</strong>新しいフレーズ</div><div><strong>${day().n}</strong>今日の回答</div></div>
+  <button class="go" data-a="today">${dn||nl?`今日の${Math.min(S.meta.size,dn+nl)}フレーズを始める`:'先に進んで学習する'}</button>
+  <p class="mut" style="margin-top:14px">歯車の歯1つが1ユニット（20フレーズ）です。覚えるほど黄色くなります。歯を押すとユニットが開きます。</p></div>${gear()}</div></div>
+  <section class="w two"><div><h2>試験日と学習ペース</h2><div class="f"><label>試験日<input type="date" id="exam" data-m="exam" value="${E(S.meta.exam)}"></label><label>目標スコア<input type="number" id="goal" data-m="goal" min="10" max="990" step="5" placeholder="730" value="${E(S.meta.goal)}"></label>
+  <label>1日の新しいフレーズ<input type="number" id="daily" data-m="daily" min="0" max="200" value="${+S.meta.daily}"></label><label>1回のフレーズ数<select id="size" data-m="size">${opt([[5,'5'],[10,'10'],[20,'20'],[30,'30']],S.meta.size)}</select></label></div>
+  ${need?`<div class="row"><p>試験前に復習の余裕を残して全部学ぶには、1日<b>${need}</b>フレーズが目安です。</p>${need!==+S.meta.daily?`<button data-a="pace" data-v="${need}">このペースにする</button>`:''}</div>`:'<p class="mut">試験日を入れると、1日に必要な数を計算します。</p>'}</div>
+  <div><h2>苦手フレーズ</h2>${P.filter(p=>star(p.id)).slice(0,5).map(p=>`<div class="li"><div><div class="en">${hi(p)}</div><p>${E(p.ja)}</p>${trap(p.id)}</div></div>`).join('')||'<p class="mut">まだありません。単語帳の「苦手」で登録できます。</p>'}
+  <div class="row" style="margin-top:14px"><button class="pri" data-a="weak">苦手だけ学習する</button></div></div></section>
+  <section class="w" style="padding-top:0"><div class="row"><label class="row"><input type="checkbox" id="auto" data-m="auto"${S.meta.auto?' checked':''}>英語を自動で読み上げる</label><label class="row">速さ<select id="rate" data-m="rate" style="width:auto">${opt([[.75,'ゆっくり'],[1,'ふつう'],[1.2,'はやい']],S.meta.rate)}</select></label></div></section><div class="band"><section class="w"><h2>記録の保存と移動</h2><p style="margin:8px 0 14px"><span id="store">${storeText()}</span>別の端末に移すときは、ここで保存したファイルを移動先で読み込みます。両方に記録があれば、フレーズごとに新しいほうを残します。</p><div class="row"><button class="pri" data-a="backup">バックアップを保存</button><label class="row" style="background:var(--bg);border-radius:12px;padding:8px 18px;min-height:44px;cursor:pointer">バックアップを読み込む<input type="file" id="imp" accept=".json,application/json,text/plain" style="position:absolute;opacity:0;width:1px;min-height:1px;height:1px"></label></div></section></div>`},
+course(){return`<section class="w"><h1>コース</h1><p class="mut" style="margin:8px 0 24px">番号順に4つのレベルに分けています。</p>${LV.map(l=>{const ps=base.filter(p=>p.id>=l[1]&&p.id<=l[2]);return`<div class="row sp"><h2>${l[0]}</h2><p class="mut">定着 ${ps.filter(p=>stat(p.id)===2).length} / ${ps.length}</p></div><div class="units">${[...Array((l[2]-l[1]+1)/20)].map((_,i)=>{const u=(l[1]-1)/20+i;return`<button data-a="unit" data-v="${u}" aria-label="ユニット${u+1}">${u+1}${bar(unit(u))}</button>`}).join('')}</div>`}).join('')}</section>`},
+unit(u){const ps=unit(u);if(!ps.length)return V.course();return`<section class="w"><div class="row sp"><h1>ユニット${u+1}</h1><div class="row"><button data-a="go" data-v="unit-${u}"${u?'':' disabled'}>前へ</button><button data-a="go" data-v="unit-${u+2}"${u<49?'':' disabled'}>次へ</button></div></div><p class="mut" style="margin:6px 0 16px">${ps[0].id}〜${ps.at(-1).id}</p>
+  <div class="row" style="margin-bottom:16px">${Object.entries(MODE).map(([m,t])=>`<button class="${m==='card'?'pri':''}" data-a="unitq" data-v="${u}" data-k="${m}">${t}</button>`).join('')}</div>${ps.map(line).join('')}</section>`},
+words(){return`<section class="w"><h1>単語帳</h1><div class="f"><label>検索<input id="fq" type="search" placeholder="英語・日本語・番号" value="${E(F.q)}"></label><label>レベル<select id="flv">${opt(LVO,F.lv)}</select></label><label>状態<select id="fst">${opt(STO,F.st)}</select></label></div><div id="res">${results()}</div></section>
+  <div class="band"><section class="w"><h2>フレーズを追加する</h2><p style="margin:8px 0">復習リストをそのまま貼り付けられます。1行に1つ、「英語 : 日本語（×覚え違い）」の形です。登録済みのフレーズは、苦手に入れて覚え違いをメモします。</p><textarea id="paste" rows="4" aria-label="追加するフレーズ" placeholder="labor cost : 人件費（×皮の費用）">${E(paste)}</textarea><div style="margin-top:10px"><button class="pri" data-a="add">追加する</button></div></section></div>`},
+custom(){return`<section class="w"><h1>カスタマイズ学習</h1><p style="margin-top:8px">範囲と出題形式を選んで学習します。</p><div class="f"><label>レベル<select id="clv">${opt(LVO,C.lv)}</select></label><label>状態<select id="cst">${opt(STO,C.st)}</select></label><label>出題形式<select id="cmode">${opt([['mix','定着度に合わせる'],...Object.entries(MODE)],C.mode)}</select></label><label>フレーズ数<select id="cn">${opt([10,20,30,50,100].map(n=>[n,n]),C.n)}</select></label></div><p id="chit" style="margin-bottom:16px">${filt(C.lv,C.st).length}フレーズが該当します。</p><button class="go" data-a="custom">この条件で始める</button></section>`},
+report(){const D=[...Array(14)].map((_,i)=>ymd(i-13)),mx=Math.max(1,...D.map(d=>S.days[d]?.n||0)),all=Object.values(S.days),sum=f=>all.reduce((s,d)=>s+(d[f]||0),0),sec=sum('s'),n=sum('n'),mas=P.filter(p=>stat(p.id)===2).length,ms=P.filter(p=>it(p.id).lw===ymd());
+  let best=0,run=0,pv='';Object.keys(S.days).filter(d=>S.days[d].n).sort().forEach(d=>{const[y,m,x]=d.split('-').map(Number),q=Date.UTC(y,m-1,x)/864e5;run=q-pv===1?run+1:1;pv=q;best=Math.max(best,run)});
+  const B=[['はじめの一歩',n>0],['3日連続',best>=3],['7日連続',best>=7],['30日連続',best>=30],['学習1時間',sec>=3600],['学習10時間',sec>=36e3],['ユニット制覇',[...Array(50)].some((_,u)=>unit(u).every(p=>stat(p.id)===2))],['100フレーズ定着',mas>=100],['500フレーズ定着',mas>=500],['1000フレーズ定着',mas>=1000]];
+  return`<section class="w"><h1>レポート</h1><div class="nums"><div><strong>${sec<3600?Math.round(sec/60)+'分':(sec/3600).toFixed(1)+'時間'}</strong>学習時間</div><div><strong>${n}</strong>回答</div><div><strong>${n?Math.round(sum('k')/n*100)+'%':'—'}</strong>正答率</div></div>
+  <div class="two"><div><h2>14日間の回答数</h2><div class="days">${D.map(d=>{const v=S.days[d]?.n||0;return`<div title="${d}: ${v}問">${v||''}<i style="height:${v/mx*72}%"></i><small>${+d.slice(8)}</small></div>`}).join('')}</div></div>
+  <div><h2>レベル別の定着</h2>${LV.map(l=>{const ps=base.filter(p=>p.id>=l[1]&&p.id<=l[2]);return`<div style="margin-top:14px"><div class="row sp"><b>${l[0]}</b><span class="mut">定着 ${ps.filter(p=>stat(p.id)===2).length}・学習中 ${ps.filter(p=>stat(p.id)===1).length}・全${ps.length}</span></div>${bar(ps)}</div>`}).join('')}</div></div></section>
+  <div class="band"><section class="w"><div class="row sp"><h2>今日の復習リスト</h2>${ms.length?'<button data-a="copy">コピー</button>':''}</div>${ms.map(p=>`<div class="li"><div><div class="en">${hi(p)}</div><p>${E(p.ja)}</p>${trap(p.id)}</div></div>`).join('')||'<p>今日まちがえたフレーズがここに並びます。</p>'}</section></div>
+  <section class="w"><h2>バッジ</h2><div class="bd">${B.map(([t,o])=>`<div class="${o?'':'off'}"><svg viewBox="-50 -50 100 100" aria-hidden="true">${[...Array(10)].map((_,i)=>`<rect x="-7" y="-47" width="14" height="20" rx="3" transform="rotate(${i*36})" fill="${o?'#ffd23f':'var(--line)'}"/>`).join('')}<circle r="35" fill="${o?'#ffd23f':'var(--line)'}"/><circle r="20" fill="var(--bg)"/>${o?'<path d="M-9 0l7 7 12-13" fill="none" stroke="var(--link)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>':''}</svg>${t}${o?'':'<br><span class="st">まだ</span>'}</div>`).join('')}</div>
+  <div style="margin-top:36px"><button data-a="reset">学習記録をリセット</button></div></section>`}};
+const line=p=>{const own=typeof p.id!=='number';return`<div class="li"><div><div class="en">${hi(p)}</div><p>${E(p.ja)}</p>${trap(p.id)}<span class="st s${stat(p.id)}">${own?'追加':p.id}・${ST[stat(p.id)]}</span></div><div class="act"><button data-a="say" data-v="${E(p.id)}">聞く</button><button data-a="star" data-v="${E(p.id)}" aria-pressed="${star(p.id)}">苦手</button><button data-a="note" data-v="${E(p.id)}">メモ</button>${own?`<button data-a="del" data-v="${E(p.id)}">削除</button>`:''}</div></div>`};
+const results=()=>{const q=F.q.trim().toLowerCase(),l=filt(F.lv,F.st).filter(p=>!q||p.en.toLowerCase().includes(q)||p.ja.includes(q)||String(p.id)===q||note(p.id).includes(q));return`<p class="mut">${l.length}件</p>${l.slice(0,F.n).map(line).join('')}${l.length>F.n?'<div style="margin-top:16px"><button data-a="more">さらに表示</button></div>':''}`};
+
+function quiz(){const c=ses.q[ses.i];
+  if(!c){const ms=ses.miss.map(i=>M.get(i)).filter(Boolean);return`<div class="q"><h1>${ses.tot?`${ses.tot}問中${ses.ok}問正解`:'カードを見終わりました'}</h1><p style="margin:10px 0 20px">${ms.length?'まちがえたフレーズは、今日の復習に入りました。':ses.tot?'全問、1回で正解しました。':'問題で確認すると、定着度が上がります。'}</p>${ms.map(line).join('')}<div class="row" style="margin-top:22px"><button class="go" data-a="today">続けて学習する</button><button data-a="quit">終わる</button></div></div>`}
+  const p=M.get(c.id),dn=ses.done;let h='';
+  if(c.m==='card')h=`<div class="ask"><p class="big en">${hi(p)}</p><button data-a="say" data-v="${E(p.id)}">聞く</button><p style="font-size:20px;font-weight:700">${E(p.ja)}</p>${trap(p.id)}</div><div class="row" style="justify-content:center"><button data-a="known">もう知っている</button><button class="go" data-a="next">つぎへ</button></div>`;
+  else{
+    h=`<p class="mut">${c.re?'もう一度・':''}${{ej:'意味を選んでください',je:'英語を選んでください',li:'聞こえた英語の意味を選んでください',sp:'空欄に入る単語を入力してください'}[c.m]}</p><div class="ask">`;
+    if(c.m==='ej')h+=`<p class="big en">${dn?hi(p):E(p.en)}</p><button data-a="say" data-v="${E(p.id)}">聞く</button>`;
+    if(c.m==='je')h+=`<p class="big">${E(p.ja)}</p>`;
+    if(c.m==='li')h+=(dn?`<p class="big en">${hi(p)}</p>`:'')+`<button class="${dn?'':'go'}" data-a="say" data-v="${E(p.id)}">もう一度聞く</button>`;
+    if(c.m==='sp'){const i=p.en.indexOf(p.key);h+=`<p class="big en">${dn?hi(p):E(p.en.slice(0,i))+E(p.key[0])+'＿'.repeat(Math.min(12,p.key.length-1))+E(p.en.slice(i+p.key.length))}</p><p style="font-size:18px">${E(p.ja)}</p>`}
+    h+='</div>';
+    if(ses.opts){const r=c.m==='je'?p.en:p.ja;h+=`<div class="op">${ses.opts.map((o,i)=>`<button data-a="ans" data-v="${i}" class="${c.m==='je'?'en ':''}${dn?(o===r?'r':i===ses.pick?'x':''):''}"${dn?' disabled':''}><span>${i+1}</span>${E(o)}</button>`).join('')}</div>`}
+    else if(!dn)h+=`<form id="sf"><input id="ans" aria-label="答え" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${p.key.length}文字"><div class="row" style="justify-content:center;margin-top:14px"><button type="button" data-a="give">わからない</button><button class="go">答える</button></div></form>`;
+    if(dn)h+=`<div class="fb" role="status"><p class="j ${ses.right?'o':'n'}">${ses.right?'正解':'不正解'}</p>${c.m==='sp'&&!ses.right&&ses.typed?`<p>入力: <span class="en">${E(ses.typed)}</span></p>`:''}${c.m==='li'||c.m==='je'?`<p>${E(p.ja)}</p>`:''}${trap(p.id)}<div class="row"><button class="go" data-a="next">つぎへ</button><button data-a="star" data-v="${E(p.id)}" aria-pressed="${star(p.id)}">${star(p.id)?'苦手から外す':'苦手に入れる'}</button>${c.m==='sp'&&!ses.right&&ses.typed?'<button data-a="okany">入力ミスなので正解にする</button>':''}</div></div>`}
+  return`<div class="qtop"><div class="w"><button data-a="quit">やめる</button><div class="pg" role="progressbar" aria-valuemin="0" aria-valuemax="${ses.q.length}" aria-valuenow="${ses.i}"><i style="width:${ses.i/ses.q.length*100}%"></i></div><b>${ses.i+1} / ${ses.q.length}</b></div></div><div class="q">${h}</div>`}
+
+function draw(){$('head').hidden=!!ses;$('head').style.display=ses?'none':'';const u=/^unit-(\d+)$/.exec(view);
+  $('nav').innerHTML=NAV.map(([a,t])=>`<a href="#${a}"${view===a||(u&&a==='course')?' aria-current="page"':''}>${t}</a>`).join('');
+  $('main').innerHTML=ses?quiz():u?V.unit(Math.min(49,Math.max(0,u[1]-1))):V[view]();
+  if(ses)($('ans')||$('main').querySelector('.go[data-a=next]'))?.focus({preventScroll:true})}
+const route=()=>{const h=location.hash.slice(1);view=NAV.some(n=>n[0]===h)||/^unit-([1-9]|[1-4]\d|50)$/.test(h)?h:'home';if(ses)ses=null;draw();scrollTo(0,0)};
+const goto=v=>{if(location.hash==='#'+v)route();else location.hash=v};
+const idOf=v=>/^\d+$/.test(v)?+v:v;
+function ask(html,f){const d=$('dlg');d.innerHTML=`<form method="dialog">${html}<div class="row" style="margin-top:16px;justify-content:flex-end"><button value="">キャンセル</button><button class="pri" value="ok">決定</button></div></form>`;d.returnValue='';d.onclose=()=>d.returnValue==='ok'&&f();d.showModal()}
+function addAll(){let a=0,b=0,bad=0;const have=new Map(P.map(p=>[norm(p.en),p]));
+  for(let l of paste.split(/\n/)){l=l.trim().replace(/^\d+[.．、)]\s*/,'');if(!l||/^【.*】$/.test(l))continue;const m=/^(.+?)\s*[:：\t]\s*(.+?)\s*(?:[（(]\s*[×✕xX]\s*(.+?)[）)])?$/.exec(l);if(!m||!/[a-z]/i.test(m[1])){bad++;continue}
+    let p=have.get(norm(m[1]))||P.find(p=>norm(p.key)===norm(m[1].replace(/[（(].*?[）)]/g,'')));if(!p){const o={id:'c'+Date.now()+a,en:m[1],ja:m[2],t:Date.now()};S.own.push(o);p=o;have.set(norm(o.en),o);a++}else b++;put(p.id,{s:true,...(m[3]?{m:m[3]}:{})})}
+  if(a)save('own');index();paste=bad?paste:'';draw();toast(`${a}件を追加、${b}件を苦手に登録${bad?`、${bad}行は読み取れませんでした`:'しました'}`)}
+const A={today,next,backup,quit(){const b=ses.back;ses=null;view=b;draw();scrollTo(0,0)},ans:v=>answer(+v),give:()=>spell(true),okany:okAnyway,
+  known(){ses.known.push(ses.q[ses.i].id);next()},say:v=>say(M.get(idOf(v)).en),
+  star(v){const id=idOf(v);put(id,{s:!star(id)});keep()},
+  note(v){const id=idOf(v),p=M.get(id);ask(`<h3 class="en">${E(p.en)}</h3><p>${E(p.ja)}</p><label style="display:block;margin-top:12px">覚え違いのメモ<input id="nt" value="${E(note(id))}" placeholder="例: 発展させる"></label>`,()=>{put(id,{m:$('nt').value.trim()});keep()})},
+  del(v){const o=S.own.find(x=>x.id===v);ask(`<p>「${E(o.en)}」を削除しますか？</p>`,()=>{o.del=1;o.t=Date.now();save('own');index();keep()})},
+  unit:v=>goto('unit-'+(+v+1)),go:goto,unitq:(v,k)=>start(`ユニット${+v+1}`,(k==='card'?unit(+v):shuf(unit(+v))).map(p=>({id:p.id,m:k}))),
+  weak(){start('苦手',shuf(P.filter(p=>star(p.id))).slice(0,S.meta.size).map(p=>({id:p.id,m:pickMode(p.id)})))},
+  custom(){start('カスタマイズ',shuf(filt(C.lv,C.st)).slice(0,+C.n).map(p=>({id:p.id,m:C.mode==='mix'?pickMode(p.id):C.mode})))},
+  pace(v){S.meta.daily=+v;S.meta.t=Date.now();save('meta');draw()},more(){F.n+=100;$('res').innerHTML=results()},add:addAll,
+  copy(){const t=`【${ymd()} 復習リスト】\n`+P.filter(p=>it(p.id).lw===ymd()).map((p,i)=>`${i+1}. ${p.en} : ${p.ja}${note(p.id)?`（×${note(p.id)}）`:''}`).join('\n');navigator.clipboard.writeText(t).then(()=>toast('コピーしました'),()=>toast('コピーできませんでした'))},
+  reset(){ask('<h3>学習記録をリセットしますか？</h3><p>定着度、苦手、メモ、学習時間がすべて消えます。元に戻せません。追加したフレーズと設定は残ります。</p>',()=>{const ks=new Set(Object.keys(S.it).map(i=>ck(isNaN(i)?i:+i)));S.r=Date.now();S.it={};S.days={};save('days','meta','own',...ks);draw();toast('リセットしました')})}};
+const keep=()=>{const y=scrollY;draw();scrollTo(0,y)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a](b.dataset.v,b.dataset.k)});
+document.addEventListener('submit',e=>{if(e.target.id==='sf'){e.preventDefault();spell()}});
+document.addEventListener('input',e=>{const i=e.target.id,v=e.target.value;if(i==='fq'){F.q=v;F.n=50;$('res').innerHTML=results()}if(i==='paste')paste=v});
+document.addEventListener('change',e=>{const t=e.target,k=t.dataset.m;if(k){let v=t.type==='checkbox'?t.checked:t.value;if(k==='daily')v=Math.max(0,Math.min(200,+v||0));if(k==='size'||k==='rate')v=+v;S.meta[k]=v;S.meta.t=Date.now();save('meta');keep();$(t.id)?.focus({preventScroll:true})}
+  if(t.id==='flv'||t.id==='fst'){F.lv=$('flv').value;F.st=$('fst').value;F.n=50;$('res').innerHTML=results()}
+  if(/^c(lv|st|mode|n)$/.test(t.id)){C={lv:$('clv').value,st:$('cst').value,mode:$('cmode').value,n:$('cn').value};$('chit').textContent=filt(C.lv,C.st).length+'フレーズが該当します。'}});
+document.addEventListener('keydown',e=>{if(!ses||$('dlg').open||e.ctrlKey||e.metaKey||e.isComposing)return;const inp=e.target.tagName==='INPUT',c=ses.q[ses.i];if(e.key==='Escape')return A.quit();if(!c||inp)return;
+  if(/^[1-4]$/.test(e.key))answer(e.key-1);else if(e.key.toLowerCase()==='r')say(M.get(c.id).en);else if(e.key==='Enter'&&(ses.done||c.m==='card')&&e.target.tagName!=='BUTTON'){e.preventDefault();next()}});
+const use=d=>{base=d.base.map(([id,en,ja,key])=>({id,en,ja,key}));TRAP=d.trap||{}};
+function welcome(){$('head').style.display='none';$('main').innerHTML=`<div class="hero" style="min-height:100vh"><div class="w" style="display:block;max-width:620px;padding-top:12vh"><h1>フレーズを読み込みましょう</h1><p style="margin:16px 0 24px">「phrasegear-data.json」か、別の端末で保存したバックアップを選んでください。読み込むのは最初の1回だけで、データはこの端末の外に送られません。</p><label class="row go" style="border-radius:12px;display:inline-flex;cursor:pointer">ファイルを選ぶ<input type="file" id="imp" accept=".json,application/json,text/plain" style="position:absolute;opacity:0;width:1px;min-height:1px;height:1px"></label></div></div>`}
+async function load(f){let d;try{d=JSON.parse(await f.text());if(d.app!=='gear'||!Array.isArray(d.base)||d.base.length!==1000||!d.base.every(r=>Array.isArray(r)&&Number.isInteger(r[0])&&r.slice(1,4).every(x=>typeof x==='string')))throw 0}catch{$('imp').value='';return toast('このファイルは読み込めません。フレーズデータかバックアップを選んでください')}
+  if(!window.GEAR_DATA)try{localStorage.setItem('gear-data',JSON.stringify({base:d.base,trap:d.trap}))}catch{return toast('この端末に保存できませんでした')}
+  const first=!base.length;use(d);const r=d.S;if(r){const p={};for(const i in r.it||{})(p['p']??={r:r.r,i:{}}).i[i]=r.it[i];merge('p',p.p||{r:r.r});merge('days',{r:r.r,d:r.days});merge('own',{r:r.r,l:r.own});merge('meta',{...r.meta,r:r.r})}
+  index();save();if(first){route();addEventListener('hashchange',route)}else draw();toast(r?'バックアップの記録を合わせました':'フレーズを読み込みました')}
+function backup(){const u=URL.createObjectURL(new Blob([JSON.stringify({app:'gear',base:base.map(p=>[p.id,p.en,p.ja,p.key]),trap:TRAP,S})],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download=`phrasegear_${ymd()}.json`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)}
+async function boot(){try{const l=JSON.parse(localStorage.getItem('gear1'));if(l?.it)S={...S,...l,meta:{...S.meta,...l.meta}}}catch{}
+  let d=window.GEAR_DATA;if(!d)try{d=JSON.parse(localStorage.getItem('gear-data'))}catch{}
+  document.addEventListener('change',e=>{if(e.target.id==='imp'&&e.target.files[0])load(e.target.files[0])});
+  if(!d?.base)return welcome();use(d);
+  index();route();addEventListener('hashchange',route);navigator.storage?.persist?.().catch(()=>{})}
+if('serviceWorker'in navigator&&location.protocol==='https:'||location.hostname==='localhost')navigator.serviceWorker?.register('sw.js').catch(()=>{});boot();
+}
+</script></body></html>
